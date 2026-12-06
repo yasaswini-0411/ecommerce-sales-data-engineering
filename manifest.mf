@@ -1,1 +1,7 @@
-{"guid":"ec9ad242-3837-4ad3-886f-2c76ed863fd5","version":"Manifest","origId":-1,"name":"manifest.mf"}
+
+{
+  "guid": "ec9ad242-3837-4ad3-886f-2c76ed863fd5",
+  "version": "Manifest",
+  "origId": -1,
+  "name": "manifest.mf"
+}
